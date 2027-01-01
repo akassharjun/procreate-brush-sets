@@ -2,7 +2,7 @@
 
 # Procreate Brush Sets
 
-**261 free, original brushes in 18 sets, for painting anime backgrounds, inking manga and comics, and drawing everything in between.**
+**287 free, original brushes in 20 sets, for painting anime backgrounds, inking manga and comics, ageing pictures like film, and drawing everything in between.**
 
 [Browse the sets](#browse-the-sets) · [Install](#install) · [What to use for what](#what-to-use-for-what) · [Find a brush](#find-a-brush-by-name) · [Download everything (.zip)](https://github.com/akassharjun/procreate-brush-sets/archive/refs/heads/main.zip)
 
@@ -64,7 +64,7 @@ Inks, printed dots and big effects for superhero comics.
 
 ### Studio kits
 
-Tools for characters, sketching, layouts, cloth, props, animals and real paint.
+Tools for characters, sketching, layouts, cloth, props, animals, real paint and blending.
 
 <table>
 <tr>
@@ -79,6 +79,18 @@ Tools for characters, sketching, layouts, cloth, props, animals and real paint.
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="studio/7-real-media/README.md"><img src="images/sets/studio-7-real-media.jpg" alt="Sample strokes from Studio 7 Real Media" width="100%"></a><br><b><a href="studio/7-real-media/README.md">Studio 7 Real Media</a></b><br>Oil, palette knife, markers, ink wash<br>13 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/7-real-media/Studio%207%20Real%20Media.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="studio/8-mixing/README.md"><img src="images/sets/studio-8-mixing.jpg" alt="Sample strokes from Studio 8 Mixing" width="100%"></a><br><b><a href="studio/8-mixing/README.md">Studio 8 Mixing</a></b><br>Blenders, smudge stick, glaze, two-colour oil<br>8 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/8-mixing/Studio%208%20Mixing.brushset">Download</a></td>
+</tr>
+</table>
+
+### Film
+
+Grain, dust, light leaks and darkroom marks that give a picture the look of film.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="film/1-grain-and-emulsion/README.md"><img src="images/sets/film-1-grain-and-emulsion.jpg" alt="Sample strokes from Film 1 Grain and Emulsion" width="100%"></a><br><b><a href="film/1-grain-and-emulsion/README.md">Film 1 Grain and Emulsion</a></b><br>Grain, light leaks, dust, film frames, emulsion<br>18 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/film/1-grain-and-emulsion/Film%201%20Grain%20and%20Emulsion.brushset">Download</a></td>
+<td width="50%" valign="top"><a href="film/1-grain-and-emulsion/README.md"><img src="images/sets/film-demo.jpg" alt="A summer scene as a frame of old film, with grain and a light leak" width="100%"></a><br>A scene aged with this set</td>
 </tr>
 </table>
 
@@ -91,7 +103,8 @@ Tools for characters, sketching, layouts, cloth, props, animals and real paint.
 | A manga fight scene | [Studio 3 Perspective and Pages](studio/3-perspective-and-pages/README.md) | [Manga 1 Ink and Tone](manga/1-ink-and-tone/README.md), [Manga 2 Action](manga/2-action/README.md) |
 | A superhero page | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md) | [Comics 2 Action](comics/2-action/README.md) |
 | A character | [Studio 2 Sketching](studio/2-sketching/README.md) | [Studio 1 Characters](studio/1-characters/README.md), [Studio 4 Fabric and Patterns](studio/4-fabric-and-patterns/README.md) |
-| A painting with real texture | [Studio 7 Real Media](studio/7-real-media/README.md) | [Ghibli-like 1 Paint](ghibli/1-paint/README.md) |
+| A painting with real texture | [Studio 7 Real Media](studio/7-real-media/README.md) | [Studio 8 Mixing](studio/8-mixing/README.md), [Ghibli-like 1 Paint](ghibli/1-paint/README.md) |
+| The look of an old photo | [Film 1 Grain and Emulsion](film/1-grain-and-emulsion/README.md) | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md) |
 
 <img src="images/summer-day.png" alt="A summer lake with tall clouds, mountains, a tree and flowers" width="49%"> <img src="images/festival-night.png" alt="Fireworks and a campfire beside a lake at night" width="49%">
 
@@ -104,6 +117,7 @@ These scenes were put together on a computer with the brush artwork, to show how
 - **Patterns:** they stay fixed to the canvas, so separate strokes line up. Paint them on a clipping mask above your flat colour.
 - **Trims** such as lace, rope and chain: draw slowly, with gentle curves.
 - **Fire, fireworks and light:** set the layer to Add for a real glow.
+- **Mixing:** paint on the same layer as the colours you want to blend. Press lightly to drag colour and harder to add it.
 
 ## Find a brush by name
 
@@ -269,6 +283,24 @@ Oil Bristle, Thick Impasto, Palette Knife, Marker Chisel, Marker Round, Wet Wate
 
 </details>
 
+<details>
+<summary><b>Studio 8 Mixing</b> (8)</summary>
+
+Dry Blender, Wet Blender, Smudge Stick, Two Colour Oil, Glaze, Scumble, Bristle Drag, Water Bleed
+
+[See pictures and descriptions](studio/8-mixing/README.md)
+
+</details>
+
+<details>
+<summary><b>Film 1 Grain and Emulsion</b> (18)</summary>
+
+Fine Film Grain, Medium Film Grain, Coarse Film Grain, Pushed Film Grain, Film Dust, Film Hairs, Film Scratches, Light Leak Stamp, Light Streak, Halation Glow, Sprocket Edge, Film Frame Stamp, Slide Mount Stamp, Brushed Emulsion, Emulsion Coat Stamp, Emulsion Lift Stamp, Cracked Emulsion, Drying Marks
+
+[See pictures and descriptions](film/1-grain-and-emulsion/README.md)
+
+</details>
+
 ## Licence
 
 Free and open. You can use these brushes in personal or paid work, change them and share them, as long as you give credit. They are released under [CC BY 4.0](LICENSE).
@@ -277,6 +309,6 @@ Credit example: "Procreate Brush Sets by akassharjun, CC BY 4.0", with a link to
 
 ## About
 
-Every shape and texture was drawn from scratch with code. Nothing was traced or copied from films, manga or comics.
+Every shape and texture was drawn from scratch with code. Nothing was traced or copied from films, photos, manga or comics.
 
 This is an independent project. It is not connected to or endorsed by Studio Ghibli or Procreate. "Ghibli-like" only describes the painting style that inspired those sets.

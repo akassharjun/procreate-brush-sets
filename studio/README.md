@@ -1,6 +1,6 @@
 # Studio kits
 
-Tools for characters, sketching, layouts, cloth, props, animals and real paint. 99 brushes in 7 sets.
+Tools for characters, sketching, layouts, cloth, props, animals, real paint and blending. 107 brushes in 8 sets.
 
 [All sets](../README.md)
 
@@ -13,6 +13,7 @@ Tools for characters, sketching, layouts, cloth, props, animals and real paint. 
 | [**Studio 5 Buildings and Props**](5-buildings-and-props/README.md) | 14 | Windows, lanterns, street furniture and props for towns old and new. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/5-buildings-and-props/Studio%205%20Buildings%20and%20Props.brushset) |
 | [**Studio 6 Animals and Food**](6-animals-and-food/README.md) | 16 | Fur, feathers and small creatures, and the details that make painted food look fresh. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/6-animals-and-food/Studio%206%20Animals%20and%20Food.brushset) |
 | [**Studio 7 Real Media**](7-real-media/README.md) | 13 | Brushes that copy real paint, markers, ink and chalk. This set depends most on Procreate's own paint engine, so expect it to differ most from the previews. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/7-real-media/Studio%207%20Real%20Media.brushset) |
+| [**Studio 8 Mixing**](8-mixing/README.md) | 8 | Eight ways to move, blend and layer paint that is already on the canvas. They use Procreate's Wet Mix, so a light touch drags colour and a firm press lays more down. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/8-mixing/Studio%208%20Mixing.brushset) |
 
 ## Studio 1 Characters
 
@@ -41,3 +42,7 @@ Tools for characters, sketching, layouts, cloth, props, animals and real paint. 
 ## Studio 7 Real Media
 
 [![Overview of Studio 7 Real Media](7-real-media/preview.png)](7-real-media/README.md)
+
+## Studio 8 Mixing
+
+[![Overview of Studio 8 Mixing](8-mixing/preview.png)](8-mixing/README.md)

@@ -4,7 +4,7 @@ Brushes that copy real paint, markers, ink and chalk. This set depends most on P
 
 **13 brushes** · [Download Studio 7 Real Media.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/7-real-media/Studio%207%20Real%20Media.brushset)
 
-[← Studio 6 Animals and Food](../../studio/6-animals-and-food/README.md) · [All sets](../../README.md)
+[← Studio 6 Animals and Food](../../studio/6-animals-and-food/README.md) · [All sets](../../README.md) · [Studio 8 Mixing →](../../studio/8-mixing/README.md)
 
 ## Overview
 
@@ -36,4 +36,4 @@ Each tile shows the brush shape on the left and a sample stroke on the right.
 - **Scatter:** draw, and marks are spread along the stroke. Lift and repeat to fill an area.
 - **Stamp:** tap once. Use a large size and a new layer, so you can move or rotate it after.
 
-[← Studio 6 Animals and Food](../../studio/6-animals-and-food/README.md) · [All sets](../../README.md)
+[← Studio 6 Animals and Food](../../studio/6-animals-and-food/README.md) · [All sets](../../README.md) · [Studio 8 Mixing →](../../studio/8-mixing/README.md)
