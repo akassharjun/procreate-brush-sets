@@ -33,7 +33,7 @@ Each tile shows the brush shape on the left and a sample stroke on the right.
 | <img src="images/sand-tone.png" alt="Sand Tone preview" width="320"> | **Sand Tone**<br>Pattern | Random fine grain in place of even dots. Good for dirt, stone, rough cloth and a tense mood. |
 | <img src="images/line-tone.png" alt="Line Tone preview" width="320"> | **Line Tone**<br>Pattern | Even horizontal lines. Use it for flat backgrounds, walls and speed without direction lines. |
 | <img src="images/grid-tone.png" alt="Grid Tone preview" width="320"> | **Grid Tone**<br>Pattern | A fine square grid of thin lines. Use it for cloth, screens, windows and plain backgrounds. |
-| <img src="images/gradient-tone-stamp.png" alt="Gradient Tone Stamp preview" width="320"> | **Gradient Tone Stamp**<br>Stamp | A square of dots that fades from heavy at the bottom to nothing at the top. Tap once, then stretch it behind a panel. |
+| <img src="images/gradient-tone-stamp.png" alt="Gradient Tone Stamp preview" width="320"> | **Gradient Tone Stamp**<br>Stamp | A square of fine dots that fades from heavy at the bottom to nothing at the top. Tap once, then stretch it behind a panel. |
 
 ## Brush types in this set
 
