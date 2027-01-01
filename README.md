@@ -1,70 +1,109 @@
+<img src="images/banner.jpg" alt="Four scenes made with these brushes: a summer lake, a manga page, a fireworks night and a comic page" width="100%">
+
 # Procreate Brush Sets
 
-261 original Procreate brushes in 18 sets, for anime backgrounds, manga, comics and everyday drawing.
+**261 free, original brushes in 18 sets, for painting anime backgrounds, inking manga and comics, and drawing everything in between.**
 
-| | |
-| --- | --- |
-| ![A summer lake with tall clouds, a tree and flowers](images/summer-day.png) | ![Fireworks and a campfire beside a lake at night](images/festival-night.png) |
-| ![A manga action page with speed lines and cracks](images/manga-page.png) | ![A comic page with cosmic dots, an explosion and a night city](images/comic-page.png) |
-
-These scenes were put together on a computer with the brush artwork. They show what the brushes are for, and are not Procreate screenshots.
-
-## Browse the sets
-
-Open a set to see a picture and a description of every brush in it.
-
-### [Ghibli-like](ghibli/README.md)
-
-Painted anime backgrounds, from sky to forest floor, inspired by the look of Studio Ghibli films. 94 brushes in 7 sets.
-
-| Set | Brushes | What you get | Download |
-| --- | --- | --- | --- |
-| [**Ghibli-like 1 Paint**](ghibli/1-paint/README.md) | 8 | Gouache, watercolour and line brushes for hand-painted anime backgrounds. Start here to block in a scene before you add details from the other sets. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/1-paint/Ghibli-like%201%20Paint.brushset) |
-| [**Ghibli-like 2 Sky**](ghibli/2-sky/README.md) | 14 | Everything above the horizon: towering summer clouds, sunset cloud, high wisps, stars, a moon and beams of light. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/2-sky/Ghibli-like%202%20Sky.brushset) |
-| [**Ghibli-like 3 Fire and Fireworks**](ghibli/3-fire-and-fireworks/README.md) | 17 | Flames with built-in light and dark layers, smoke, embers and a full set of festival fireworks. Most of them look best on a layer set to Add. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/3-fire-and-fireworks/Ghibli-like%203%20Fire%20and%20Fireworks.brushset) |
-| [**Ghibli-like 4 Trees**](ghibli/4-trees/README.md) | 12 | Leaves, whole trees, vines and bark. Work from dark to light: dark leaves first, then lighter ones on top. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/4-trees/Ghibli-like%204%20Trees.brushset) |
-| [**Ghibli-like 5 Grass and Flowers**](ghibli/5-grass-and-flowers/README.md) | 11 | Grass at every distance, and flowers from tiny dots to full blooms. Place the small brushes far away and the large ones in front. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/5-grass-and-flowers/Ghibli-like%205%20Grass%20and%20Flowers.brushset) |
-| [**Ghibli-like 6 Water and Weather**](ghibli/6-water-and-weather/README.md) | 13 | Calm lakes, sea foam and waves, plus rain, snow and mist. Most of these are light marks made to sit on top of a flat water colour. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/6-water-and-weather/Ghibli-like%206%20Water%20and%20Weather.brushset) |
-| [**Ghibli-like 7 Land, Town and Magic**](ghibli/7-land-town-and-magic/README.md) | 19 | Rocks, moss and mountains, tiling building surfaces, and the small magical details that finish a scene. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/7-land-town-and-magic/Ghibli-like%207%20Land%2C%20Town%20and%20Magic.brushset) |
-
-### [Manga](manga/README.md)
-
-Pens, screentone and action effects for black and white manga pages. 39 brushes in 2 sets.
-
-| Set | Brushes | What you get | Download |
-| --- | --- | --- | --- |
-| [**Manga 1 Ink and Tone**](manga/1-ink-and-tone/README.md) | 18 | Pens, hatching and screentone for black and white manga pages. Ink on one layer and put the tones on a layer below it. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/manga/1-ink-and-tone/Manga%201%20Ink%20and%20Tone.brushset) |
-| [**Manga 2 Action**](manga/2-action/README.md) | 21 | Speed, impact, lightning and the small symbols manga uses for feelings. Stamps are big on purpose, so they can fill a whole panel. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/manga/2-action/Manga%202%20Action.brushset) |
-
-### [Comics](comics/README.md)
-
-Inks, printed dots and big effects for superhero comics. 29 brushes in 2 sets.
-
-| Set | Brushes | What you get | Download |
-| --- | --- | --- | --- |
-| [**Comics 1 Ink and Print**](comics/1-ink-and-print/README.md) | 15 | The look of printed American comics: brush and quill inking, hatching, Ben-Day dots and rough paper. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/comics/1-ink-and-print/Comics%201%20Ink%20and%20Print.brushset) |
-| [**Comics 2 Action**](comics/2-action/README.md) | 14 | Cosmic energy, explosions, city backdrops and lettering shapes for superhero pages. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/comics/2-action/Comics%202%20Action.brushset) |
-
-### [Studio kits](studio/README.md)
-
-Tools for characters, sketching, layouts, cloth, props, animals and real paint. 99 brushes in 7 sets.
-
-| Set | Brushes | What you get | Download |
-| --- | --- | --- | --- |
-| [**Studio 1 Characters**](studio/1-characters/README.md) | 15 | Skin, eyes, hair and clothing details for finishing a character. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/1-characters/Studio%201%20Characters.brushset) |
-| [**Studio 2 Sketching**](studio/2-sketching/README.md) | 12 | Pencils and charcoal for rough work, plus guides you can draw on top of. Put the guides on their own layer and lower the opacity. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/2-sketching/Studio%202%20Sketching.brushset) |
-| [**Studio 3 Perspective and Pages**](studio/3-perspective-and-pages/README.md) | 14 | Accurate grids and ready-made comic page layouts. These are guides, so stamp them large and on their own layer. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/3-perspective-and-pages/Studio%203%20Perspective%20and%20Pages.brushset) |
-| [**Studio 4 Fabric and Patterns**](studio/4-fabric-and-patterns/README.md) | 15 | Repeating cloth and Japanese patterns that stay fixed to the canvas, plus trims that follow your line. Paint a pattern on a clipping mask over the clothes, then use Liquify to follow the folds. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/4-fabric-and-patterns/Studio%204%20Fabric%20and%20Patterns.brushset) |
-| [**Studio 5 Buildings and Props**](studio/5-buildings-and-props/README.md) | 14 | Windows, lanterns, street furniture and props for towns old and new. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/5-buildings-and-props/Studio%205%20Buildings%20and%20Props.brushset) |
-| [**Studio 6 Animals and Food**](studio/6-animals-and-food/README.md) | 16 | Fur, feathers and small creatures, and the details that make painted food look fresh. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/6-animals-and-food/Studio%206%20Animals%20and%20Food.brushset) |
-| [**Studio 7 Real Media**](studio/7-real-media/README.md) | 13 | Brushes that copy real paint, markers, ink and chalk. This set depends most on Procreate's own paint engine, so expect it to differ most from the previews. | [.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/7-real-media/Studio%207%20Real%20Media.brushset) |
+[Browse the sets](#browse-the-sets) · [Install](#install) · [What to use for what](#what-to-use-for-what) · [Find a brush](#find-a-brush-by-name) · [Download everything (.zip)](https://github.com/akassharjun/procreate-brush-sets/archive/refs/heads/main.zip)
 
 ## Install
 
-1. Open this page on your iPad and tap a `.brushset` link above.
-2. Open the downloaded file from the Files app. Procreate adds it to your brush library as a new set.
+1. Open this page on your iPad and tap **Download** under a set.
+2. Open the file from the Files app. Procreate adds the set to your Brush Library.
 
-You can also download the file on a computer and send it to the iPad with AirDrop or iCloud Drive.
+On a computer? Download the file there, then send it to your iPad with AirDrop or iCloud Drive.
+
+> [!NOTE]
+> These brushes are new and have not been tested in Procreate yet. The pictures here are simulated, so size, pressure and wet paint may feel different on your iPad. If something feels off, [open an issue](https://github.com/akassharjun/procreate-brush-sets/issues).
+
+## Browse the sets
+
+Tap a picture to see every brush in that set, with a sample stroke and a description.
+
+### Ghibli-like
+
+Painted anime backgrounds, from sky to forest floor, inspired by the look of Studio Ghibli films.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="ghibli/1-paint/README.md"><img src="images/sets/ghibli-1-paint.jpg" alt="Sample strokes from Ghibli-like 1 Paint" width="100%"></a><br><b><a href="ghibli/1-paint/README.md">Ghibli-like 1 Paint</a></b><br>Gouache, watercolour and line<br>8 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/1-paint/Ghibli-like%201%20Paint.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="ghibli/2-sky/README.md"><img src="images/sets/ghibli-2-sky.jpg" alt="Sample strokes from Ghibli-like 2 Sky" width="100%"></a><br><b><a href="ghibli/2-sky/README.md">Ghibli-like 2 Sky</a></b><br>Clouds, stars, moon and sunbeams<br>14 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/2-sky/Ghibli-like%202%20Sky.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="ghibli/3-fire-and-fireworks/README.md"><img src="images/sets/ghibli-3-fire-and-fireworks.jpg" alt="Sample strokes from Ghibli-like 3 Fire and Fireworks" width="100%"></a><br><b><a href="ghibli/3-fire-and-fireworks/README.md">Ghibli-like 3 Fire and Fireworks</a></b><br>Flames, smoke and festival nights<br>17 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/3-fire-and-fireworks/Ghibli-like%203%20Fire%20and%20Fireworks.brushset">Download</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="ghibli/4-trees/README.md"><img src="images/sets/ghibli-4-trees.jpg" alt="Sample strokes from Ghibli-like 4 Trees" width="100%"></a><br><b><a href="ghibli/4-trees/README.md">Ghibli-like 4 Trees</a></b><br>Leaves, whole trees, vines, bark<br>12 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/4-trees/Ghibli-like%204%20Trees.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="ghibli/5-grass-and-flowers/README.md"><img src="images/sets/ghibli-5-grass-and-flowers.jpg" alt="Sample strokes from Ghibli-like 5 Grass and Flowers" width="100%"></a><br><b><a href="ghibli/5-grass-and-flowers/README.md">Ghibli-like 5 Grass and Flowers</a></b><br>Meadows, daisies, falling petals<br>11 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/5-grass-and-flowers/Ghibli-like%205%20Grass%20and%20Flowers.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="ghibli/6-water-and-weather/README.md"><img src="images/sets/ghibli-6-water-and-weather.jpg" alt="Sample strokes from Ghibli-like 6 Water and Weather" width="100%"></a><br><b><a href="ghibli/6-water-and-weather/README.md">Ghibli-like 6 Water and Weather</a></b><br>Waves, ripples, rain and mist<br>13 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/6-water-and-weather/Ghibli-like%206%20Water%20and%20Weather.brushset">Download</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="ghibli/7-land-town-and-magic/README.md"><img src="images/sets/ghibli-7-land-town-and-magic.jpg" alt="Sample strokes from Ghibli-like 7 Land, Town and Magic" width="100%"></a><br><b><a href="ghibli/7-land-town-and-magic/README.md">Ghibli-like 7 Land, Town and Magic</a></b><br>Mountains, roofs, stone and spells<br>19 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/7-land-town-and-magic/Ghibli-like%207%20Land%2C%20Town%20and%20Magic.brushset">Download</a></td>
+</tr>
+</table>
+
+### Manga
+
+Pens, screentone and action effects for black and white manga pages.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="manga/1-ink-and-tone/README.md"><img src="images/sets/manga-1-ink-and-tone.jpg" alt="Sample strokes from Manga 1 Ink and Tone" width="100%"></a><br><b><a href="manga/1-ink-and-tone/README.md">Manga 1 Ink and Tone</a></b><br>Pens, hatching and screentone<br>18 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/manga/1-ink-and-tone/Manga%201%20Ink%20and%20Tone.brushset">Download</a></td>
+<td width="50%" valign="top"><a href="manga/2-action/README.md"><img src="images/sets/manga-2-action.jpg" alt="Sample strokes from Manga 2 Action" width="100%"></a><br><b><a href="manga/2-action/README.md">Manga 2 Action</a></b><br>Speed lines, impact and emotion marks<br>21 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/manga/2-action/Manga%202%20Action.brushset">Download</a></td>
+</tr>
+</table>
+
+### Comics
+
+Inks, printed dots and big effects for superhero comics.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="comics/1-ink-and-print/README.md"><img src="images/sets/comics-1-ink-and-print.jpg" alt="Sample strokes from Comics 1 Ink and Print" width="100%"></a><br><b><a href="comics/1-ink-and-print/README.md">Comics 1 Ink and Print</a></b><br>Brush inks, Ben-Day dots, newsprint<br>15 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/comics/1-ink-and-print/Comics%201%20Ink%20and%20Print.brushset">Download</a></td>
+<td width="50%" valign="top"><a href="comics/2-action/README.md"><img src="images/sets/comics-2-action.jpg" alt="Sample strokes from Comics 2 Action" width="100%"></a><br><b><a href="comics/2-action/README.md">Comics 2 Action</a></b><br>Krackle, explosions and speech bubbles<br>14 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/comics/2-action/Comics%202%20Action.brushset">Download</a></td>
+</tr>
+</table>
+
+### Studio kits
+
+Tools for characters, sketching, layouts, cloth, props, animals and real paint.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="studio/1-characters/README.md"><img src="images/sets/studio-1-characters.jpg" alt="Sample strokes from Studio 1 Characters" width="100%"></a><br><b><a href="studio/1-characters/README.md">Studio 1 Characters</a></b><br>Skin, eyes, hair and folds<br>15 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/1-characters/Studio%201%20Characters.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="studio/2-sketching/README.md"><img src="images/sets/studio-2-sketching.jpg" alt="Sample strokes from Studio 2 Sketching" width="100%"></a><br><b><a href="studio/2-sketching/README.md">Studio 2 Sketching</a></b><br>Pencils, plus head, hand and figure guides<br>12 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/2-sketching/Studio%202%20Sketching.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="studio/3-perspective-and-pages/README.md"><img src="images/sets/studio-3-perspective-and-pages.jpg" alt="Sample strokes from Studio 3 Perspective and Pages" width="100%"></a><br><b><a href="studio/3-perspective-and-pages/README.md">Studio 3 Perspective and Pages</a></b><br>Perspective grids and comic page layouts<br>14 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/3-perspective-and-pages/Studio%203%20Perspective%20and%20Pages.brushset">Download</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="studio/4-fabric-and-patterns/README.md"><img src="images/sets/studio-4-fabric-and-patterns.jpg" alt="Sample strokes from Studio 4 Fabric and Patterns" width="100%"></a><br><b><a href="studio/4-fabric-and-patterns/README.md">Studio 4 Fabric and Patterns</a></b><br>Knit, plaid, lace, Japanese patterns<br>15 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/4-fabric-and-patterns/Studio%204%20Fabric%20and%20Patterns.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="studio/5-buildings-and-props/README.md"><img src="images/sets/studio-5-buildings-and-props.jpg" alt="Sample strokes from Studio 5 Buildings and Props" width="100%"></a><br><b><a href="studio/5-buildings-and-props/README.md">Studio 5 Buildings and Props</a></b><br>Lanterns, torii, train track, rope<br>14 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/5-buildings-and-props/Studio%205%20Buildings%20and%20Props.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="studio/6-animals-and-food/README.md"><img src="images/sets/studio-6-animals-and-food.jpg" alt="Sample strokes from Studio 6 Animals and Food" width="100%"></a><br><b><a href="studio/6-animals-and-food/README.md">Studio 6 Animals and Food</a></b><br>Fur, koi, cats, rice and noodles<br>16 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/6-animals-and-food/Studio%206%20Animals%20and%20Food.brushset">Download</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="studio/7-real-media/README.md"><img src="images/sets/studio-7-real-media.jpg" alt="Sample strokes from Studio 7 Real Media" width="100%"></a><br><b><a href="studio/7-real-media/README.md">Studio 7 Real Media</a></b><br>Oil, palette knife, markers, ink wash<br>13 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/studio/7-real-media/Studio%207%20Real%20Media.brushset">Download</a></td>
+</tr>
+</table>
+
+## What to use for what
+
+| You want to draw | Start with | Then add |
+| --- | --- | --- |
+| A summer landscape | [Ghibli-like 2 Sky](ghibli/2-sky/README.md) | [Ghibli-like 4 Trees](ghibli/4-trees/README.md), [Ghibli-like 5 Grass and Flowers](ghibli/5-grass-and-flowers/README.md) |
+| A festival at night | [Ghibli-like 3 Fire and Fireworks](ghibli/3-fire-and-fireworks/README.md) | [Studio 5 Buildings and Props](studio/5-buildings-and-props/README.md), [Ghibli-like 6 Water and Weather](ghibli/6-water-and-weather/README.md) |
+| A manga fight scene | [Studio 3 Perspective and Pages](studio/3-perspective-and-pages/README.md) | [Manga 1 Ink and Tone](manga/1-ink-and-tone/README.md), [Manga 2 Action](manga/2-action/README.md) |
+| A superhero page | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md) | [Comics 2 Action](comics/2-action/README.md) |
+| A character | [Studio 2 Sketching](studio/2-sketching/README.md) | [Studio 1 Characters](studio/1-characters/README.md), [Studio 4 Fabric and Patterns](studio/4-fabric-and-patterns/README.md) |
+| A painting with real texture | [Studio 7 Real Media](studio/7-real-media/README.md) | [Ghibli-like 1 Paint](ghibli/1-paint/README.md) |
+
+<img src="images/summer-day.png" alt="A summer lake with tall clouds, mountains, a tree and flowers" width="49%"> <img src="images/festival-night.png" alt="Fireworks and a campfire beside a lake at night" width="49%">
+
+These scenes were put together on a computer with the brush artwork, to show how the sets work together. They are not Procreate screenshots.
+
+## Tips
+
+- **Pick your own colour.** The brushes carry no colour. The pictures above only show ideas.
+- **Stamps:** tap once, at a large size, on a new layer. You can then move, rotate or recolour it.
+- **Patterns:** they stay fixed to the canvas, so separate strokes line up. Paint them on a clipping mask above your flat colour.
+- **Trims** such as lace, rope and chain: draw slowly, with gentle curves.
+- **Fire, fireworks and light:** set the layer to Add for a real glow.
 
 ## Find a brush by name
 
@@ -230,14 +269,6 @@ Oil Bristle, Thick Impasto, Palette Knife, Marker Chisel, Marker Round, Wet Wate
 
 </details>
 
-## Good to know
-
-- **Colour:** brushes carry no colour of their own. They paint with the colour you pick.
-- **Stamps:** tap once, at a large size, on a new layer.
-- **Patterns:** the pattern is fixed to the canvas. Paint it on a clipping mask above your flat colour.
-- **Glowing things:** fire, fireworks and light look best on a layer set to Add.
-- **Previews:** the pictures are simulated. The brushes have not been tested in Procreate yet, so size, pressure and wet paint may feel different. If something feels off, please open an issue.
-
 ## Licence
 
 Free and open. You can use these brushes in personal or paid work, change them and share them, as long as you give credit. They are released under [CC BY 4.0](LICENSE).
@@ -246,6 +277,6 @@ Credit example: "Procreate Brush Sets by akassharjun, CC BY 4.0", with a link to
 
 ## About
 
-All shapes and textures here were drawn from scratch with code. Nothing was traced or copied from films, manga or comics.
+Every shape and texture was drawn from scratch with code. Nothing was traced or copied from films, manga or comics.
 
 This is an independent project. It is not connected to or endorsed by Studio Ghibli or Procreate. "Ghibli-like" only describes the painting style that inspired those sets.
