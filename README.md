@@ -231,6 +231,12 @@ Oil Bristle, Thick Impasto, Palette Knife, Marker Chisel, Marker Round, Wet Wate
 - **Glowing things:** fire, fireworks and light look best on a layer set to Add.
 - **Previews:** the pictures are simulated. The brushes have not been tested in Procreate yet, so size, pressure and wet paint may feel different. If something feels off, please open an issue.
 
+## Licence
+
+Do whatever you want with these brushes. Use them in personal or paid work, change them, share them or sell them. You do not need to ask or give credit.
+
+They are released under [CC0 1.0](LICENSE), which gives up copyright as far as the law allows. CC0 does not cover trademarks, such as the names of studios and apps mentioned here.
+
 ## About
 
 All shapes and textures here were drawn from scratch with code. Nothing was traced or copied from films, manga or comics.
