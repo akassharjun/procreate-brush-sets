@@ -2,7 +2,7 @@
 
 # Procreate Brush Sets
 
-**405 free, original brushes in 25 sets, plus 12 colour palettes. For painting anime backgrounds, inking manga and comics, ageing pictures like film, printing posters, mapping fantasy worlds, and drawing everything in between.**
+**462 free, original brushes in 27 sets, plus 12 colour palettes. For painting anime backgrounds, inking manga and comics, ageing pictures like film, printing posters, mapping fantasy worlds, lighting neon cities, and drawing everything in between.**
 
 [Browse the sets](#browse-the-sets) · [Install](#install) · [What to use for what](#what-to-use-for-what) · [Find a brush](#find-a-brush-by-name) · [Download everything (.zip)](https://github.com/akassharjun/procreate-brush-sets/archive/refs/heads/main.zip)
 
@@ -86,6 +86,17 @@ Old maps and invented beasts, for books, games and world building.
 </tr>
 </table>
 
+### Sci-fi
+
+Machines, space and neon streets, for science fiction, cyberpunk and retro posters.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="scifi/1-machines/README.md"><img src="images/sets/scifi-1-machines.jpg" alt="Sample strokes from Sci-fi 1 Machines" width="100%"></a><br><b><a href="scifi/1-machines/README.md">Sci-fi 1 Machines</a></b><br>Hull plates, pipes, robots, ships and planets<br>28 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/scifi/1-machines/Sci-fi%201%20Machines.brushset">Download</a></td>
+<td width="50%" valign="top"><a href="scifi/2-neon/README.md"><img src="images/sets/scifi-2-neon.jpg" alt="Sample strokes from Sci-fi 2 Neon" width="100%"></a><br><b><a href="scifi/2-neon/README.md">Sci-fi 2 Neon</a></b><br>Glowing signs, screens, wet streets, retro sun<br>29 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/scifi/2-neon/Sci-fi%202%20Neon.brushset">Download</a></td>
+</tr>
+</table>
+
 ### Studio kits
 
 Tools for characters, sketching, layouts, cloth, props, animals, real paint and blending.
@@ -140,6 +151,8 @@ Risograph, linocut, woodblock and screen-print marks for a handmade finish.
 | A manga fight scene | [Studio 3 Perspective and Pages](studio/3-perspective-and-pages/README.md) | [Manga 1 Ink and Tone](manga/1-ink-and-tone/README.md), [Manga 2 Action](manga/2-action/README.md) |
 | A fantasy map | [Fantasy 1 Maps](fantasy/1-maps/README.md) | [Fantasy 2 Creatures](fantasy/2-creatures/README.md) |
 | A dragon or monster | [Fantasy 2 Creatures](fantasy/2-creatures/README.md) | [Studio 1 Characters](studio/1-characters/README.md), [Ghibli-like 3 Fire and Fireworks](ghibli/3-fire-and-fireworks/README.md) |
+| A spaceship or robot | [Sci-fi 1 Machines](scifi/1-machines/README.md) | [Studio 3 Perspective and Pages](studio/3-perspective-and-pages/README.md), [Comics 2 Action](comics/2-action/README.md) |
+| A neon city at night | [Sci-fi 2 Neon](scifi/2-neon/README.md) | [Sci-fi 1 Machines](scifi/1-machines/README.md), [Studio 5 Buildings and Props](studio/5-buildings-and-props/README.md) |
 | A retro poster | [Print 1 Riso and Linocut](print/1-riso-and-linocut/README.md) | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md), [Riso Inks palette](palettes/README.md#riso-inks) |
 | A superhero page | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md) | [Comics 2 Action](comics/2-action/README.md) |
 | A character | [Studio 2 Sketching](studio/2-sketching/README.md) | [Studio 1 Characters](studio/1-characters/README.md), [Studio 4 Fabric and Patterns](studio/4-fabric-and-patterns/README.md) |
@@ -150,6 +163,8 @@ Risograph, linocut, woodblock and screen-print marks for a handmade finish.
 <img src="ghibli/8-interiors/room.png" alt="A kitchen with a curtained window, books, jars and hanging herbs" width="49%"> <img src="ghibli/9-seasons/seasons.png" alt="The same countryside in spring, summer, autumn and winter" width="49%">
 <img src="fantasy/1-maps/map.png" alt="An island map with mountains, forests, a castle and sea monsters" width="49%"> <img src="fantasy/2-creatures/creatures.png" alt="A field guide page with dragon parts and eight patterned eggs" width="49%">
 
+<img src="scifi/1-machines/hangar.png" alt="A hangar with a robot and a flying car, looking out at a starship and a ringed planet" width="49%"> <img src="scifi/2-neon/street.png" alt="A rainy neon street with glowing signs, flying cars and a hologram fish" width="49%">
+
 These scenes were put together on a computer with the brush artwork, to show how the sets work together. They are not Procreate screenshots.
 
 ## Tips
@@ -158,7 +173,7 @@ These scenes were put together on a computer with the brush artwork, to show how
 - **Stamps:** tap once, at a large size, on a new layer. You can then move, rotate or recolour it.
 - **Patterns:** they stay fixed to the canvas, so separate strokes line up. Paint them on a clipping mask above your flat colour.
 - **Trims** such as lace, rope and chain: draw slowly, with gentle curves. For books, jars and icicles, draw a straight line from left to right.
-- **Fire, fireworks and light:** set the layer to Add for a real glow.
+- **Fire, fireworks, neon and light:** set the layer to Add for a real glow.
 - **Mixing:** paint on the same layer as the colours you want to blend. Press lightly to drag colour and harder to add it.
 
 ## Find a brush by name
@@ -385,6 +400,24 @@ Map Pen, Coast Shading, Coast Ripples, River, Road, Border Line, City Wall, Map 
 Dragon Scales, Snake Scales, Armour Hide, Pebbled Skin, Wrinkled Hide, Feather Coat, Tiger Stripes, Leopard Spots, Back Spikes, Belly Plates, Tentacle, Sharp Teeth, Bones, Claw Tracks, Slime Drips, Bat Flock, Eyes in the Dark, Dragon Wing Stamp, Feathered Wing Stamp, Dragon Eye Stamp, Curled Horn Stamp, Antlers Stamp, Clawed Foot Stamp, Flying Dragon Stamp
 
 [See pictures and descriptions](fantasy/2-creatures/README.md)
+
+</details>
+
+<details>
+<summary><b>Sci-fi 1 Machines</b> (28)</summary>
+
+Hull Plating, Greebles, Hex Plating, Vent Slats, Tread Plate, Circuit Board, Chipped Paint, Ship Windows, Panel Line, Cable Bundle, Ribbed Hose, Pipe Run, Hazard Stripes, Running Lights, Tank Track, Weld Seam, Future City, Asteroids, Nebula, Ringed Planet Stamp, Cratered Moon Stamp, Spiral Galaxy Stamp, Starship Stamp, Hover Car Stamp, Robot Stamp, Airlock Door Stamp, Rocket Engine Stamp, Exhaust Flame Stamp
+
+[See pictures and descriptions](scifi/1-machines/README.md)
+
+</details>
+
+<details>
+<summary><b>Sci-fi 2 Neon</b> (29)</summary>
+
+Neon Tube, Laser Line, Glass Tube, Neon Glow, Double Tube, Marquee Bulbs, Arrow Lights, Light Trails, Wire Mountains, Scanlines, Screen Pixels, Hologram, Data Rain, Lit Windows, Wet Road, Street Reflection, City Bokeh, Glitch Blocks, Screen Readouts, Neon Symbols, Retro Sun Stamp, Grid Floor Stamp, Lens Flare Stamp, Target Ring Stamp, Screen Frame Stamp, Noodle Bar Sign Stamp, Arrow Sign Stamp, Blank Sign Stamp, Neon Palms Stamp
+
+[See pictures and descriptions](scifi/2-neon/README.md)
 
 </details>
 
