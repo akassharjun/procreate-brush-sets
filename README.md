@@ -2,13 +2,13 @@
 
 # Procreate Brush Sets
 
-**287 free, original brushes in 20 sets, for painting anime backgrounds, inking manga and comics, ageing pictures like film, and drawing everything in between.**
+**308 free, original brushes in 21 sets, plus 12 colour palettes. For painting anime backgrounds, inking manga and comics, ageing pictures like film, printing posters, and drawing everything in between.**
 
 [Browse the sets](#browse-the-sets) · [Install](#install) · [What to use for what](#what-to-use-for-what) · [Find a brush](#find-a-brush-by-name) · [Download everything (.zip)](https://github.com/akassharjun/procreate-brush-sets/archive/refs/heads/main.zip)
 
 ## Install
 
-1. Open this page on your iPad and tap **Download** under a set.
+1. Open this page on your iPad and tap **Download** under a set. Not sure which? Take the [Starter Pack](starter/pack/README.md).
 2. Open the file from the Files app. Procreate adds the set to your Brush Library.
 
 On a computer? Download the file there, then send it to your iPad with AirDrop or iCloud Drive.
@@ -19,6 +19,17 @@ On a computer? Download the file there, then send it to your iPad with AirDrop o
 ## Browse the sets
 
 Tap a picture to see every brush in that set, with a sample stroke and a description.
+
+### Start here
+
+A small pack of favourites, and colour palettes to go with every style.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="starter/pack/README.md"><img src="images/sets/starter-pack.jpg" alt="Sample strokes from Starter Pack" width="100%"></a><br><b><a href="starter/pack/README.md">Starter Pack</a></b><br>25 favourites to sketch, ink, paint and finish<br>25 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/starter/pack/Starter%20Pack.brushset">Download</a></td>
+<td width="50%" valign="top"><a href="palettes/README.md"><img src="images/sets/palettes.jpg" alt="Strips of colour from the palettes" width="100%"></a><br><b><a href="palettes/README.md">Colour palettes</a></b><br>Skies, skin, comics, film and riso inks<br>12 palettes of 30 colours</td>
+</tr>
+</table>
 
 ### Ghibli-like
 
@@ -94,6 +105,17 @@ Grain, dust, light leaks and darkroom marks that give a picture the look of film
 </tr>
 </table>
 
+### Print
+
+Risograph, linocut, woodblock and screen-print marks for a handmade finish.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="print/1-riso-and-linocut/README.md"><img src="images/sets/print-1-riso-and-linocut.jpg" alt="Sample strokes from Print 1 Riso and Linocut" width="100%"></a><br><b><a href="print/1-riso-and-linocut/README.md">Print 1 Riso and Linocut</a></b><br>Riso grain, carved lino, woodgrain, worn type<br>21 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/print/1-riso-and-linocut/Print%201%20Riso%20and%20Linocut.brushset">Download</a></td>
+<td width="50%" valign="top"><a href="print/1-riso-and-linocut/README.md"><img src="images/sets/print-demo.jpg" alt="A printed poster of hills, flowers and a carved sun" width="100%"></a><br>A poster made with this set</td>
+</tr>
+</table>
+
 ## What to use for what
 
 | You want to draw | Start with | Then add |
@@ -101,6 +123,7 @@ Grain, dust, light leaks and darkroom marks that give a picture the look of film
 | A summer landscape | [Ghibli-like 2 Sky](ghibli/2-sky/README.md) | [Ghibli-like 4 Trees](ghibli/4-trees/README.md), [Ghibli-like 5 Grass and Flowers](ghibli/5-grass-and-flowers/README.md) |
 | A festival at night | [Ghibli-like 3 Fire and Fireworks](ghibli/3-fire-and-fireworks/README.md) | [Studio 5 Buildings and Props](studio/5-buildings-and-props/README.md), [Ghibli-like 6 Water and Weather](ghibli/6-water-and-weather/README.md) |
 | A manga fight scene | [Studio 3 Perspective and Pages](studio/3-perspective-and-pages/README.md) | [Manga 1 Ink and Tone](manga/1-ink-and-tone/README.md), [Manga 2 Action](manga/2-action/README.md) |
+| A retro poster | [Print 1 Riso and Linocut](print/1-riso-and-linocut/README.md) | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md), [Riso Inks palette](palettes/README.md#riso-inks) |
 | A superhero page | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md) | [Comics 2 Action](comics/2-action/README.md) |
 | A character | [Studio 2 Sketching](studio/2-sketching/README.md) | [Studio 1 Characters](studio/1-characters/README.md), [Studio 4 Fabric and Patterns](studio/4-fabric-and-patterns/README.md) |
 | A painting with real texture | [Studio 7 Real Media](studio/7-real-media/README.md) | [Studio 8 Mixing](studio/8-mixing/README.md), [Ghibli-like 1 Paint](ghibli/1-paint/README.md) |
@@ -112,7 +135,7 @@ These scenes were put together on a computer with the brush artwork, to show how
 
 ## Tips
 
-- **Pick your own colour.** The brushes carry no colour. The pictures above only show ideas.
+- **Pick your own colour.** The brushes carry no colour. The pictures above only show ideas, and the [palettes](palettes/README.md) give you colours to start from.
 - **Stamps:** tap once, at a large size, on a new layer. You can then move, rotate or recolour it.
 - **Patterns:** they stay fixed to the canvas, so separate strokes line up. Paint them on a clipping mask above your flat colour.
 - **Trims** such as lace, rope and chain: draw slowly, with gentle curves.
@@ -298,6 +321,15 @@ Dry Blender, Wet Blender, Smudge Stick, Two Colour Oil, Glaze, Scumble, Bristle 
 Fine Film Grain, Medium Film Grain, Coarse Film Grain, Pushed Film Grain, Film Dust, Film Hairs, Film Scratches, Light Leak Stamp, Light Streak, Halation Glow, Sprocket Edge, Film Frame Stamp, Slide Mount Stamp, Brushed Emulsion, Emulsion Coat Stamp, Emulsion Lift Stamp, Cracked Emulsion, Drying Marks
 
 [See pictures and descriptions](film/1-grain-and-emulsion/README.md)
+
+</details>
+
+<details>
+<summary><b>Print 1 Riso and Linocut</b> (21)</summary>
+
+Riso Grain Light, Riso Grain Dark, Riso Solid Ink, Misprint Pen, Print Marks Stamp, Lino Gouge, Chatter Marks, Cleared Lino, Relief Ink, Brayer Roll, Block Frame Stamp, Lino Leaves, Lino Sun Stamp, Lino Flower Stamp, Woodgrain Print, Baren Swirls, Sesame Ink, Bokashi Fade, Squeegee Drag, Worn Type, Rubber Ring Stamp
+
+[See pictures and descriptions](print/1-riso-and-linocut/README.md)
 
 </details>
 

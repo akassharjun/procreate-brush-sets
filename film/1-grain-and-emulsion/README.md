@@ -4,7 +4,7 @@ Grain, dust, light leaks and darkroom marks for giving a drawing or photo the lo
 
 **18 brushes** · [Download Film 1 Grain and Emulsion.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/film/1-grain-and-emulsion/Film%201%20Grain%20and%20Emulsion.brushset)
 
-[← Studio 8 Mixing](../../studio/8-mixing/README.md) · [All sets](../../README.md)
+[← Studio 8 Mixing](../../studio/8-mixing/README.md) · [All sets](../../README.md) · [Print 1 Riso and Linocut →](../../print/1-riso-and-linocut/README.md)
 
 ## Overview
 
@@ -55,4 +55,4 @@ This picture was put together on a computer with the brush artwork. It is not a 
 - **Pattern:** paint to reveal a pattern that stays fixed to the canvas, so separate strokes line up.
 - **Stamp:** tap once. Use a large size and a new layer, so you can move or rotate it after.
 
-[← Studio 8 Mixing](../../studio/8-mixing/README.md) · [All sets](../../README.md)
+[← Studio 8 Mixing](../../studio/8-mixing/README.md) · [All sets](../../README.md) · [Print 1 Riso and Linocut →](../../print/1-riso-and-linocut/README.md)
