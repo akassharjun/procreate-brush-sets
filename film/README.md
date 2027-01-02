@@ -1,6 +1,6 @@
 # Film
 
-Grain, dust, light leaks and darkroom marks that give a picture the look of film. 18 brushes in 1 sets.
+Grain, dust, light leaks and darkroom marks that give a picture the look of film. 18 brushes in 1 set.
 
 [All sets](../README.md)
 
