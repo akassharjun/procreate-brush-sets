@@ -2,7 +2,7 @@
 
 # Procreate Brush Sets
 
-**308 free, original brushes in 21 sets, plus 12 colour palettes. For painting anime backgrounds, inking manga and comics, ageing pictures like film, printing posters, and drawing everything in between.**
+**353 free, original brushes in 23 sets, plus 12 colour palettes. For painting anime backgrounds, inking manga and comics, ageing pictures like film, printing posters, and drawing everything in between.**
 
 [Browse the sets](#browse-the-sets) · [Install](#install) · [What to use for what](#what-to-use-for-what) · [Find a brush](#find-a-brush-by-name) · [Download everything (.zip)](https://github.com/akassharjun/procreate-brush-sets/archive/refs/heads/main.zip)
 
@@ -48,6 +48,8 @@ Painted anime backgrounds, from sky to forest floor, inspired by the look of Stu
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="ghibli/7-land-town-and-magic/README.md"><img src="images/sets/ghibli-7-land-town-and-magic.jpg" alt="Sample strokes from Ghibli-like 7 Land, Town and Magic" width="100%"></a><br><b><a href="ghibli/7-land-town-and-magic/README.md">Ghibli-like 7 Land, Town and Magic</a></b><br>Mountains, roofs, stone and spells<br>19 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/7-land-town-and-magic/Ghibli-like%207%20Land%2C%20Town%20and%20Magic.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="ghibli/8-interiors/README.md"><img src="images/sets/ghibli-8-interiors.jpg" alt="Sample strokes from Ghibli-like 8 Interiors" width="100%"></a><br><b><a href="ghibli/8-interiors/README.md">Ghibli-like 8 Interiors</a></b><br>Books, jars, tatami, curtains, window light<br>21 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/8-interiors/Ghibli-like%208%20Interiors.brushset">Download</a></td>
+<td width="33%" valign="top"><a href="ghibli/9-seasons/README.md"><img src="images/sets/ghibli-9-seasons.jpg" alt="Sample strokes from Ghibli-like 9 Seasons" width="100%"></a><br><b><a href="ghibli/9-seasons/README.md">Ghibli-like 9 Seasons</a></b><br>Cherry blossom to maple leaves and snow<br>24 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/9-seasons/Ghibli-like%209%20Seasons.brushset">Download</a></td>
 </tr>
 </table>
 
@@ -121,6 +123,8 @@ Risograph, linocut, woodblock and screen-print marks for a handmade finish.
 | You want to draw | Start with | Then add |
 | --- | --- | --- |
 | A summer landscape | [Ghibli-like 2 Sky](ghibli/2-sky/README.md) | [Ghibli-like 4 Trees](ghibli/4-trees/README.md), [Ghibli-like 5 Grass and Flowers](ghibli/5-grass-and-flowers/README.md) |
+| A cosy room | [Ghibli-like 8 Interiors](ghibli/8-interiors/README.md) | [Studio 4 Fabric and Patterns](studio/4-fabric-and-patterns/README.md), [Studio 6 Animals and Food](studio/6-animals-and-food/README.md) |
+| Spring, autumn or winter | [Ghibli-like 9 Seasons](ghibli/9-seasons/README.md) | [Ghibli-like 2 Sky](ghibli/2-sky/README.md), [Ghibli-like 4 Trees](ghibli/4-trees/README.md) |
 | A festival at night | [Ghibli-like 3 Fire and Fireworks](ghibli/3-fire-and-fireworks/README.md) | [Studio 5 Buildings and Props](studio/5-buildings-and-props/README.md), [Ghibli-like 6 Water and Weather](ghibli/6-water-and-weather/README.md) |
 | A manga fight scene | [Studio 3 Perspective and Pages](studio/3-perspective-and-pages/README.md) | [Manga 1 Ink and Tone](manga/1-ink-and-tone/README.md), [Manga 2 Action](manga/2-action/README.md) |
 | A retro poster | [Print 1 Riso and Linocut](print/1-riso-and-linocut/README.md) | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md), [Riso Inks palette](palettes/README.md#riso-inks) |
@@ -130,6 +134,7 @@ Risograph, linocut, woodblock and screen-print marks for a handmade finish.
 | The look of an old photo | [Film 1 Grain and Emulsion](film/1-grain-and-emulsion/README.md) | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md) |
 
 <img src="images/summer-day.png" alt="A summer lake with tall clouds, mountains, a tree and flowers" width="49%"> <img src="images/festival-night.png" alt="Fireworks and a campfire beside a lake at night" width="49%">
+<img src="ghibli/8-interiors/room.png" alt="A kitchen with a curtained window, books, jars and hanging herbs" width="49%"> <img src="ghibli/9-seasons/seasons.png" alt="The same countryside in spring, summer, autumn and winter" width="49%">
 
 These scenes were put together on a computer with the brush artwork, to show how the sets work together. They are not Procreate screenshots.
 
@@ -138,7 +143,7 @@ These scenes were put together on a computer with the brush artwork, to show how
 - **Pick your own colour.** The brushes carry no colour. The pictures above only show ideas, and the [palettes](palettes/README.md) give you colours to start from.
 - **Stamps:** tap once, at a large size, on a new layer. You can then move, rotate or recolour it.
 - **Patterns:** they stay fixed to the canvas, so separate strokes line up. Paint them on a clipping mask above your flat colour.
-- **Trims** such as lace, rope and chain: draw slowly, with gentle curves.
+- **Trims** such as lace, rope and chain: draw slowly, with gentle curves. For books, jars and icicles, draw a straight line from left to right.
 - **Fire, fireworks and light:** set the layer to Add for a real glow.
 - **Mixing:** paint on the same layer as the colours you want to blend. Press lightly to drag colour and harder to add it.
 
@@ -204,6 +209,24 @@ Calm Water, Water Glints, Sun Glitter, Ripple Rings, Underwater Light, Sea Foam,
 Moss Cushions, Moss Speckle, Rock Face, Pebbles, Mountain Range, Mountain Ridge, Lone Peak Stamp, Rolling Hills, Cobblestone, Roof Tiles, Brick Wall, Wood Planks, Old Plaster, Soot Fluff, Magic Orbs, Magic Swirl, Sunlight Dapples, Bird Flock, Wind Lines
 
 [See pictures and descriptions](ghibli/7-land-town-and-magic/README.md)
+
+</details>
+
+<details>
+<summary><b>Ghibli-like 8 Interiors</b> (21)</summary>
+
+Tatami, Cabinet Drawers, Patchwork Tiles, Floral Wallpaper, Woven Rug, Basket Weave, Bamboo Blind, Book Row, Jars and Bottles, Kitchen Rail, Carved Trim, Fresh Bread, Hanging Herbs, Garlic Strings, Potted Plants, Dust in Light, Book Stack Stamp, Kettle Stamp, Curtain Stamp, Window Light Stamp, Pendant Lamp Stamp
+
+[See pictures and descriptions](ghibli/8-interiors/README.md)
+
+</details>
+
+<details>
+<summary><b>Ghibli-like 9 Seasons</b> (24)</summary>
+
+Cherry Blossom, Blossom Cloud, Cherry Tree Stamp, Weeping Cherry, Plum Branch Stamp, Fallen Petals, Bamboo Stalks, Bamboo Leaves, Hydrangea, Morning Glory Vine, Sunflowers, Fireflies, Ripe Rice, Spider Lilies, Maple Leaves, Maple Spray, Ginkgo Leaves, Fallen Leaves, Persimmon Branch Stamp, Snow Cap, Snowy Bough, Icicles, Window Frost, Snow Footprints
+
+[See pictures and descriptions](ghibli/9-seasons/README.md)
 
 </details>
 

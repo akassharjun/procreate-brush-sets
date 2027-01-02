@@ -4,7 +4,7 @@ Rocks, moss and mountains, tiling building surfaces, and the small magical detai
 
 **19 brushes** · [Download Ghibli-like 7 Land, Town and Magic.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/ghibli/7-land-town-and-magic/Ghibli-like%207%20Land%2C%20Town%20and%20Magic.brushset)
 
-[← Ghibli-like 6 Water and Weather](../../ghibli/6-water-and-weather/README.md) · [All sets](../../README.md) · [Manga 1 Ink and Tone →](../../manga/1-ink-and-tone/README.md)
+[← Ghibli-like 6 Water and Weather](../../ghibli/6-water-and-weather/README.md) · [All sets](../../README.md) · [Ghibli-like 8 Interiors →](../../ghibli/8-interiors/README.md)
 
 ## Overview
 
@@ -43,4 +43,4 @@ Each tile shows the brush shape on the left and a sample stroke on the right.
 - **Pattern:** paint to reveal a pattern that stays fixed to the canvas, so separate strokes line up.
 - **Stamp:** tap once. Use a large size and a new layer, so you can move or rotate it after.
 
-[← Ghibli-like 6 Water and Weather](../../ghibli/6-water-and-weather/README.md) · [All sets](../../README.md) · [Manga 1 Ink and Tone →](../../manga/1-ink-and-tone/README.md)
+[← Ghibli-like 6 Water and Weather](../../ghibli/6-water-and-weather/README.md) · [All sets](../../README.md) · [Ghibli-like 8 Interiors →](../../ghibli/8-interiors/README.md)

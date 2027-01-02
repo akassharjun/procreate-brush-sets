@@ -4,7 +4,7 @@ Pens, hatching and screentone for black and white manga pages. Ink on one layer 
 
 **18 brushes** · [Download Manga 1 Ink and Tone.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/manga/1-ink-and-tone/Manga%201%20Ink%20and%20Tone.brushset)
 
-[← Ghibli-like 7 Land, Town and Magic](../../ghibli/7-land-town-and-magic/README.md) · [All sets](../../README.md) · [Manga 2 Action →](../../manga/2-action/README.md)
+[← Ghibli-like 9 Seasons](../../ghibli/9-seasons/README.md) · [All sets](../../README.md) · [Manga 2 Action →](../../manga/2-action/README.md)
 
 ## Overview
 
@@ -44,4 +44,4 @@ Each tile shows the brush shape on the left and a sample stroke on the right.
 - **Pattern:** paint to reveal a pattern that stays fixed to the canvas, so separate strokes line up.
 - **Stamp:** tap once. Use a large size and a new layer, so you can move or rotate it after.
 
-[← Ghibli-like 7 Land, Town and Magic](../../ghibli/7-land-town-and-magic/README.md) · [All sets](../../README.md) · [Manga 2 Action →](../../manga/2-action/README.md)
+[← Ghibli-like 9 Seasons](../../ghibli/9-seasons/README.md) · [All sets](../../README.md) · [Manga 2 Action →](../../manga/2-action/README.md)
