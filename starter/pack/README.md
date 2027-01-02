@@ -4,7 +4,7 @@ Twenty-five brushes picked from the other sets, enough to sketch, ink, paint and
 
 **25 brushes** · [Download Starter Pack.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/starter/pack/Starter%20Pack.brushset)
 
-[← Print 1 Riso and Linocut](../../print/1-riso-and-linocut/README.md) · [All sets](../../README.md)
+[← Print 1 Riso and Linocut](../../print/1-riso-and-linocut/README.md) · [All sets](../../README.md) · [Fantasy 1 Maps →](../../fantasy/1-maps/README.md)
 
 ## Overview
 
@@ -50,4 +50,4 @@ Each tile shows the brush shape on the left and a sample stroke on the right.
 - **Trim:** draw slowly, with gentle curves. The mark turns to follow your stroke.
 - **Pattern:** paint to reveal a pattern that stays fixed to the canvas, so separate strokes line up.
 
-[← Print 1 Riso and Linocut](../../print/1-riso-and-linocut/README.md) · [All sets](../../README.md)
+[← Print 1 Riso and Linocut](../../print/1-riso-and-linocut/README.md) · [All sets](../../README.md) · [Fantasy 1 Maps →](../../fantasy/1-maps/README.md)

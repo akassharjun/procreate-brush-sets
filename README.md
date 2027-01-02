@@ -2,7 +2,7 @@
 
 # Procreate Brush Sets
 
-**353 free, original brushes in 23 sets, plus 12 colour palettes. For painting anime backgrounds, inking manga and comics, ageing pictures like film, printing posters, and drawing everything in between.**
+**405 free, original brushes in 25 sets, plus 12 colour palettes. For painting anime backgrounds, inking manga and comics, ageing pictures like film, printing posters, mapping fantasy worlds, and drawing everything in between.**
 
 [Browse the sets](#browse-the-sets) · [Install](#install) · [What to use for what](#what-to-use-for-what) · [Find a brush](#find-a-brush-by-name) · [Download everything (.zip)](https://github.com/akassharjun/procreate-brush-sets/archive/refs/heads/main.zip)
 
@@ -75,6 +75,17 @@ Inks, printed dots and big effects for superhero comics.
 </tr>
 </table>
 
+### Fantasy
+
+Old maps and invented beasts, for books, games and world building.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="fantasy/1-maps/README.md"><img src="images/sets/fantasy-1-maps.jpg" alt="Sample strokes from Fantasy 1 Maps" width="100%"></a><br><b><a href="fantasy/1-maps/README.md">Fantasy 1 Maps</a></b><br>Coasts, mountains, towns, compass, sea monsters<br>28 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/fantasy/1-maps/Fantasy%201%20Maps.brushset">Download</a></td>
+<td width="50%" valign="top"><a href="fantasy/2-creatures/README.md"><img src="images/sets/fantasy-2-creatures.jpg" alt="Sample strokes from Fantasy 2 Creatures" width="100%"></a><br><b><a href="fantasy/2-creatures/README.md">Fantasy 2 Creatures</a></b><br>Scales, hides, horns, wings, eyes and teeth<br>24 brushes · <a href="https://github.com/akassharjun/procreate-brush-sets/raw/main/fantasy/2-creatures/Fantasy%202%20Creatures.brushset">Download</a></td>
+</tr>
+</table>
+
 ### Studio kits
 
 Tools for characters, sketching, layouts, cloth, props, animals, real paint and blending.
@@ -127,6 +138,8 @@ Risograph, linocut, woodblock and screen-print marks for a handmade finish.
 | Spring, autumn or winter | [Ghibli-like 9 Seasons](ghibli/9-seasons/README.md) | [Ghibli-like 2 Sky](ghibli/2-sky/README.md), [Ghibli-like 4 Trees](ghibli/4-trees/README.md) |
 | A festival at night | [Ghibli-like 3 Fire and Fireworks](ghibli/3-fire-and-fireworks/README.md) | [Studio 5 Buildings and Props](studio/5-buildings-and-props/README.md), [Ghibli-like 6 Water and Weather](ghibli/6-water-and-weather/README.md) |
 | A manga fight scene | [Studio 3 Perspective and Pages](studio/3-perspective-and-pages/README.md) | [Manga 1 Ink and Tone](manga/1-ink-and-tone/README.md), [Manga 2 Action](manga/2-action/README.md) |
+| A fantasy map | [Fantasy 1 Maps](fantasy/1-maps/README.md) | [Fantasy 2 Creatures](fantasy/2-creatures/README.md) |
+| A dragon or monster | [Fantasy 2 Creatures](fantasy/2-creatures/README.md) | [Studio 1 Characters](studio/1-characters/README.md), [Ghibli-like 3 Fire and Fireworks](ghibli/3-fire-and-fireworks/README.md) |
 | A retro poster | [Print 1 Riso and Linocut](print/1-riso-and-linocut/README.md) | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md), [Riso Inks palette](palettes/README.md#riso-inks) |
 | A superhero page | [Comics 1 Ink and Print](comics/1-ink-and-print/README.md) | [Comics 2 Action](comics/2-action/README.md) |
 | A character | [Studio 2 Sketching](studio/2-sketching/README.md) | [Studio 1 Characters](studio/1-characters/README.md), [Studio 4 Fabric and Patterns](studio/4-fabric-and-patterns/README.md) |
@@ -135,6 +148,7 @@ Risograph, linocut, woodblock and screen-print marks for a handmade finish.
 
 <img src="images/summer-day.png" alt="A summer lake with tall clouds, mountains, a tree and flowers" width="49%"> <img src="images/festival-night.png" alt="Fireworks and a campfire beside a lake at night" width="49%">
 <img src="ghibli/8-interiors/room.png" alt="A kitchen with a curtained window, books, jars and hanging herbs" width="49%"> <img src="ghibli/9-seasons/seasons.png" alt="The same countryside in spring, summer, autumn and winter" width="49%">
+<img src="fantasy/1-maps/map.png" alt="An island map with mountains, forests, a castle and sea monsters" width="49%"> <img src="fantasy/2-creatures/creatures.png" alt="A field guide page with dragon parts and eight patterned eggs" width="49%">
 
 These scenes were put together on a computer with the brush artwork, to show how the sets work together. They are not Procreate screenshots.
 
@@ -353,6 +367,24 @@ Fine Film Grain, Medium Film Grain, Coarse Film Grain, Pushed Film Grain, Film D
 Riso Grain Light, Riso Grain Dark, Riso Solid Ink, Misprint Pen, Print Marks Stamp, Lino Gouge, Chatter Marks, Cleared Lino, Relief Ink, Brayer Roll, Block Frame Stamp, Lino Leaves, Lino Sun Stamp, Lino Flower Stamp, Woodgrain Print, Baren Swirls, Sesame Ink, Bokashi Fade, Squeegee Drag, Worn Type, Rubber Ring Stamp
 
 [See pictures and descriptions](print/1-riso-and-linocut/README.md)
+
+</details>
+
+<details>
+<summary><b>Fantasy 1 Maps</b> (28)</summary>
+
+Map Pen, Coast Shading, Coast Ripples, River, Road, Border Line, City Wall, Map Frame, Map Mountains, Map Hills, Map Forest, Map Pines, Map Marsh, Map Dunes, Map Villages, Sea Dots, Sea Waves, Old Parchment, Volcano Stamp, Castle Stamp, Compass Rose Stamp, Bearing Lines Stamp, Sailing Ship Stamp, Sea Serpent Stamp, Kraken Stamp, Title Ribbon Stamp, Cartouche Stamp, Scale Bar Stamp
+
+[See pictures and descriptions](fantasy/1-maps/README.md)
+
+</details>
+
+<details>
+<summary><b>Fantasy 2 Creatures</b> (24)</summary>
+
+Dragon Scales, Snake Scales, Armour Hide, Pebbled Skin, Wrinkled Hide, Feather Coat, Tiger Stripes, Leopard Spots, Back Spikes, Belly Plates, Tentacle, Sharp Teeth, Bones, Claw Tracks, Slime Drips, Bat Flock, Eyes in the Dark, Dragon Wing Stamp, Feathered Wing Stamp, Dragon Eye Stamp, Curled Horn Stamp, Antlers Stamp, Clawed Foot Stamp, Flying Dragon Stamp
+
+[See pictures and descriptions](fantasy/2-creatures/README.md)
 
 </details>
 
