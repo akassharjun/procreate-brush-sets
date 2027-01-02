@@ -4,7 +4,7 @@ Skins, horns, wings, teeth and eyes for dragons, sea monsters and other beasts. 
 
 **24 brushes** · [Download Fantasy 2 Creatures.brushset](https://github.com/akassharjun/procreate-brush-sets/raw/main/fantasy/2-creatures/Fantasy%202%20Creatures.brushset)
 
-[← Fantasy 1 Maps](../../fantasy/1-maps/README.md) · [All sets](../../README.md)
+[← Fantasy 1 Maps](../../fantasy/1-maps/README.md) · [All sets](../../README.md) · [Sci-fi 1 Machines →](../../scifi/1-machines/README.md)
 
 ## Overview
 
@@ -59,4 +59,4 @@ This picture was put together on a computer with the brush artwork and a normal 
 - **Pattern:** paint to reveal a pattern that stays fixed to the canvas, so separate strokes line up.
 - **Stamp:** tap once. Use a large size and a new layer, so you can move or rotate it after.
 
-[← Fantasy 1 Maps](../../fantasy/1-maps/README.md) · [All sets](../../README.md)
+[← Fantasy 1 Maps](../../fantasy/1-maps/README.md) · [All sets](../../README.md) · [Sci-fi 1 Machines →](../../scifi/1-machines/README.md)
